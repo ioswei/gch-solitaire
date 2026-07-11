@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GchSolitaire · Support</title>
+  <meta name="description" content="GchSolitaire official support page for iOS.">
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0d0f1a;
+      --panel: #171b2b;
+      --text: #f5f2eb;
+      --muted: #a8a29a;
+      --gold: #c9a962;
+      --border: rgba(201, 169, 98, 0.25);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: Georgia, "Songti SC", serif;
+      background:
+        radial-gradient(circle at 50% 0%, rgba(201, 169, 98, 0.08), transparent 42%),
+        var(--bg);
+      color: var(--text);
+      display: grid;
+      place-items: center;
+      padding: 32px 20px;
+    }
+    main {
+      width: min(640px, 100%);
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 36px 28px;
+      box-shadow: 0 24px 80px rgba(0, 0, 0, 0.35);
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 2rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+    .tagline {
+      margin: 0 0 28px;
+      color: var(--gold);
+      font-size: 0.95rem;
+    }
+    section + section {
+      margin-top: 24px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+    }
+    h2 {
+      margin: 0 0 10px;
+      font-size: 1rem;
+      color: var(--gold);
+      font-weight: normal;
+      letter-spacing: 0.04em;
+    }
+    p, li, a {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.7;
+      color: var(--muted);
+    }
+    a { color: var(--gold); }
+    ul { margin: 0; padding-left: 1.2rem; }
+    .mono {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.85rem;
+      word-break: break-all;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>GchSolitaire</h1>
+    <p class="tagline">静室接龙 · 官方支持</p>
+
+    <section>
+      <h2>应用支持</h2>
+      <p>玩心接龙（GchSolitaire）是一款离线单人纸牌游戏，包含经典接龙、空当接龙、每日挑战与关卡模式。</p>
+      <ul>
+        <li>反馈邮箱：<a href="mailto:feedback@gchsolitaire.app">feedback@gchsolitaire.app</a></li>
+        <li>隐私与数据：所有进度仅保存在你的设备本地，不上传服务器。</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Support (English)</h2>
+      <p>GchSolitaire is an offline solitaire app for iOS with Klondike, FreeCell, daily challenges, and level mode.</p>
+      <ul>
+        <li>Feedback: <a href="mailto:feedback@gchsolitaire.app">feedback@gchsolitaire.app</a></li>
+        <li>Privacy: Game progress stays on your device only.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>广告验证文件</h2>
+      <p>Google AdMob / ads.txt 验证文件：</p>
+      <ul>
+        <li><a href="app-ads.txt">app-ads.txt</a>（移动应用，上架必填）</li>
+        <li><a href="ads.txt">ads.txt</a>（网站广告）</li>
+      </ul>
+      <p class="mono">google.com, pub-8482591824436059, DIRECT, f08c47fec0942fa0</p>
+    </section>
+  </main>
+</body>
+</html>
